@@ -1,0 +1,30 @@
+/* SPDX-FileCopyrightText: 2026 site-kit contributors
+   SPDX-License-Identifier: AGPL-3.0-or-later
+   Akzent MAID (my AI desktop): Waldgrün, bewusst abseits der Orange-Familie; das Eulen-Logo bleibt orange.
+   Prüfen: python3 tools/contrast.py */
+:root {
+  --accent: #1d7a3e;
+  --accent-hover: #165f30;
+  --on-accent: #ffffff;
+  --accent-text: #18703a;
+  --accent-soft: #e3f4e8;
+  --accent-soft-fg: #165f30;
+  --focus: #1d7a3e;
+  --h-accent: #4ade80;
+  --h-accent-text: #7beba0;
+  --h-on-accent: #052e14;
+  --h-soft: #0f2a19;
+  --h-soft-fg: #8ff0b0;
+  --h-glow: 74 222 128;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #4ade80;
+    --accent-hover: #7beba0;
+    --on-accent: #052e14;
+    --accent-text: #7beba0;
+    --accent-soft: #0f2a19;
+    --accent-soft-fg: #8ff0b0;
+    --focus: #7beba0;
+  }
+}

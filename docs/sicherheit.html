@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sicherheit &amp; Governance · MAID</title>
+<meta name="description" content="Sandbox je Agent, Egress-Filter, zentrale Richtlinien, Audit ohne Inhalte, Secure-Mode mit lokalen Modellen, Entra-ID, Budgets und Lieferketten-Nachweise.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAID">
+<meta property="og:title" content="Sicherheit &amp; Governance · MAID">
+<meta property="og:description" content="Sandbox je Agent, Egress-Filter, zentrale Richtlinien, Audit ohne Inhalte, Secure-Mode mit lokalen Modellen, Entra-ID, Budgets und Lieferketten-Nachweise.">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1115">
+<link rel="canonical" href="sicherheit.html">
+<link rel="alternate" hreflang="de" href="sicherheit.html">
+<link rel="alternate" hreflang="en" href="en/security.html">
+<link rel="alternate" hreflang="x-default" href="sicherheit.html">
+<link rel="stylesheet" href="assets/style.css?v=717cf8b9d0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="k-page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="MAID (my AI desktop) – Startseite">
+      <svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><span class="brand-text"><span class="brand-name">MAID</span><span class="brand-sub">my AI desktop · alpha</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="mainnav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="funktionen.html">Funktionen</a></li><li><a href="sicherheit.html" aria-current="page">Sicherheit & Governance</a></li><li><a href="entwickler.html">Entwickler</a></li><li><a href="white-label.html">White-Label</a></li><li><a href="vergleich.html">Vergleich</a></li><li><a href="doku/index.html">Doku</a></li><li><a href="mitmachen.html">Kontakt</a></li></ul></nav>
+    <div class="tools">
+      <form class="search" role="search" action="suche.html" method="get">
+        <label for="q" class="sr-only">Suche</label>
+        <input id="q" name="q" type="search" placeholder="Suchen …" autocomplete="off">
+      </form>
+      <a class="lang-switch" href="en/security.html" hreflang="en" lang="en" aria-label="English version of this page"><span aria-hidden="true">EN</span><span class="lang-long" aria-hidden="true">English</span></a>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<header class="page-head"><div class="wrap"><p class="eyebrow">my AI desktop</p><h1>Sicherheit &amp; Governance</h1><p class="lead">Sandbox je Agent, Egress-Filter, zentrale Richtlinien, Audit ohne Inhalte, Secure-Mode mit lokalen Modellen, Entra-ID, Budgets und Lieferketten-Nachweise.</p></div></header><div class="page with-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#sandbox">Agenten-Sandbox</a></li><li><a href="#egress">Egress-Filter</a></li><li><a href="#secure-mode">Secure-Mode und lokale Modelle</a></li><li><a href="#richtlinien">Richtlinien</a></li><li><a href="#berechtigungen">Berechtigungen für Werkzeuge</a></li><li><a href="#audit">Audit und Nachweis</a></li><li><a href="#identitaet">Identität, Rollen, Budgets</a></li><li><a href="#secrets">Schlüssel und Geheimnisse</a></li><li><a href="#artefakte">Artefakte und Freigaben</a></li><li><a href="#erweiterungen">Erweiterungen</a></li><li><a href="#lieferkette">Lieferkette</a></li><li><a href="#regelwerke">Regelwerke</a></li></ol></nav><div class="content"><article class="doc"><p>KI-Agenten lesen Dateien, führen Befehle aus und rufen Websites auf. MAID behandelt jeden Agenten deshalb als <strong>nicht vertrauenswürdigen Prozess</strong>: Er läuft isoliert, sein Netzverkehr wird gefiltert, und was er darf, legt die Organisation fest.</p>
+<blockquote><p><strong>Stand:</strong> Dezember 2026. Punkte mit <em>in Arbeit</em> sind auf dem Entwicklungsstand vorhanden, aber noch nicht veröffentlicht. MAID liefert Bausteine für Ihre Compliance – das Produkt ist nicht zertifiziert.</p></blockquote>
+<h2 id="sandbox">Agenten-Sandbox<a class="anchor" href="#sandbox" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li><strong>Ein Container je Unterhaltung</strong> (Docker oder Podman), unter Windows alternativ in einer eigenen WSL-Distribution ohne Docker.</li><li>Nicht privilegiert, nur einzelne Rechte, nur der Arbeitsordner ist sichtbar.</li><li><strong>Strenger Modus:</strong> schreibgeschütztes Root-Dateisystem, alle Rechte entzogen, <code>no-new-privileges</code>.</li><li>Grenzen für Speicher, CPU, Prozesse und temporären Speicher einstellbar.</li><li><em>In Arbeit:</em> Die Richtlinie „Sandbox für Code“ zwingt auch den Code-Modus in den Container.</li><li><strong>Cloud:</strong> Jede Cloud-Unterhaltung bekommt einen eigenen Container. Der Hub selbst hat keinen Zugriff auf den Docker-Socket, sondern nur über einen filternden Proxy; ein Prüfskript belegt die Isolation.</li></ul>
+<h2 id="egress">Egress-Filter<a class="anchor" href="#egress" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Die Sandbox erreicht nur das Modell-Gateway und freigegebene Ziele. Alles andere wird mit <strong>403 und Begründung</strong> abgewiesen.</p>
+<p><em>In Arbeit:</em> zentrale Netzregeln der Organisation –</p>
+<ul><li>Freigabe- und Sperrliste,</li><li>vier Egress-Modi bis <strong>„Nur das Modell“</strong>,</li><li>optionaler Unternehmens-Proxy,</li><li>gültig auch für Cloud-Sitzungen, WebFetch und den Agent-Browser.</li></ul>
+<h2 id="secure-mode">Secure-Mode und lokale Modelle<a class="anchor" href="#secure-mode" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>Die <strong>Modellquelle</strong> (lokal, Gateway, Hub) wird je Unterhaltung gewählt; Richtlinien können eine Mindeststufe vorgeben.</li><li>Die Stufe <strong>„Offline“</strong> erlaubt nur Verbindungen zum eigenen Rechner.</li><li>Lokale Unterhaltungen bleiben <strong>dauerhaft lokal</strong>: kein Sync, keine Übergabe in die Cloud, kein Veröffentlichen.</li><li>Memory, Chatsuche und Projektwissen aus lokalen Unterhaltungen gelangen nicht an das Gateway.</li><li>Downloads lokaler Modelle lassen sich über einen eigenen Spiegel führen oder sperren.</li></ul>
+<h2 id="richtlinien">Richtlinien<a class="anchor" href="#richtlinien" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Rund <strong>40 Richtlinienfelder</strong>, unter anderem:</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Bereich</th><th scope="col">Beispiele</th></tr></thead><tbody><tr><td>Modelle und Modi</td><td>erlaubte Modelle, Chat/Cowork/Code, Secure-Mode-Mindeststufe</td></tr><tr><td>Werkzeuge</td><td>gesperrte Werkzeuge, MCP-Server, MCP nur mit lokalen Modellen</td></tr><tr><td>Sandbox und Netz</td><td>Sandbox-Pflicht, Egress-Modus, Frei-/Sperrlisten</td></tr><tr><td>Browser</td><td>nur freigegebene Websites, interne Adressen, Anmelde- und Bezahlseiten</td></tr><tr><td>Teilen</td><td>Freigabelinks, Veröffentlichen von Artefakten</td></tr><tr><td>Betrieb</td><td>Mindestversion des Desktops, Telefon, Budgets</td></tr></tbody></table></div>
+<p>Richtlinien werden von <strong>Standard → Organisation → Team → Person</strong> zusammengeführt. Felder lassen sich als <strong>verbindlich</strong> markieren, eine Vorschau zeigt die wirksame Richtlinie je Person. Vorlagen: <em>Streng</em>, <em>Standard</em>, <em>Entwickler</em>, <em>Nur lokal</em> und (in Arbeit) <em>Compliance</em>.</p>
+<p>Veraltete Desktop-Versionen unterhalb der Mindestversion bekommen keine Daten und keine Schlüssel mehr.</p>
+<h2 id="berechtigungen">Berechtigungen für Werkzeuge<a class="anchor" href="#berechtigungen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Werkzeugaufrufe der Agenten gibt die Person im Dialog frei; per Richtlinie gesperrte Werkzeuge sind gar nicht verfügbar. Plugins können diesen Dialog nicht umgehen.</p>
+<h2 id="audit">Audit und Nachweis<a class="anchor" href="#audit" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li><strong>Audit-Log</strong> für Anmeldungen, Freigaben, MCP-Aufrufe, Änderungen an Richtlinien, Budgets, Erweiterungen und Projekten – <strong>ohne Inhalte und ohne Schlüssel</strong>. Aufbewahrung einstellbar (Standard 365 Tage).</li><li><em>In Arbeit:</em> <strong>Nachweis je Gerät</strong> – „Richtlinie angewendet / veraltet“, „Sandbox fehlt“ – und Protokoll gesperrter Ziele aus Sandbox, WebFetch, Browser und Cloud.</li><li>Das LLM-Relay protokolliert nur Metadaten.</li></ul>
+<h2 id="identitaet">Identität, Rollen, Budgets<a class="anchor" href="#identitaet" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li><strong>Microsoft Entra ID</strong> (SSO): Admin-Rolle über eine App-Rolle, Entra-Gruppen werden zu Teams; lokale Teams und das Sperren von Personen sind möglich. Terraform-Vorlagen für die App-Registrierung liegen bei.</li><li>Rollen <em>Admin</em> und <em>Mitglied</em>, Zusatzrechte für Telefon und Projekt-Reporting, ein nicht sperrbarer Notfall-Admin.</li><li><strong>Budgets</strong> je Person, Team und Organisation über persönliche virtuelle Gateway-Schlüssel – oder die IT verwaltet ihr zentrales Gateway selbst.</li><li><strong>Projekt-Reporting</strong> nach Projektnummer mit Datenschutzschwellen (Mindestgruppengröße, Auswertung je Person abschaltbar, Aufbewahrung).</li></ul>
+<h2 id="secrets">Schlüssel und Geheimnisse<a class="anchor" href="#secrets" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>Schlüssel liegen in der sicheren Ablage des Betriebssystems (Windows DPAPI, macOS Keychain, Linux Secret Service).</li><li>Zugangsdaten für MCP-Server werden verschlüsselt gespeichert und nur maskiert angezeigt.</li><li>Mit der Modellquelle <em>Hub</em> verlassen die Gateway-Schlüssel das Backend nie.</li></ul>
+<h2 id="artefakte">Artefakte und Freigaben<a class="anchor" href="#artefakte" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Artefakte laufen in einem abgeschotteten Rahmen mit eigener Herkunft und strenger Content-Security-Policy ohne Netzzugriff. Veröffentlichte Artefakte kommen von einer separaten Adresse ohne Cookies; Freigabelinks sind widerrufbar und haben eigene Rechte.</p>
+<h2 id="erweiterungen">Erweiterungen<a class="anchor" href="#erweiterungen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>MCP-Bundles (.mcpb) werden auf ihre Signatur geprüft – Bundles mit ungültiger Signatur werden immer abgelehnt. Admins verteilen Erweiterungen zentral als <strong>Pflicht</strong> oder <strong>Angebot</strong>, mit verschlüsselten Vorgaben.</p>
+<h2 id="lieferkette">Lieferkette<a class="anchor" href="#lieferkette" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Zu jeder Auslieferung gehören eine <strong>SBOM im Format CycloneDX 1.6</strong>, Third-Party-Notices und eine Lizenzprüfung nach festgelegter Richtlinie – ausgerichtet auf die Anforderungen des Cyber Resilience Act.</p>
+<p>Offen und ehrlich: Die Code-Signatur der Installer ist vorbereitet, für Windows aber noch nicht aktiv; macOS-Builds sind derzeit nur ad-hoc signiert.</p>
+<h2 id="regelwerke">Regelwerke<a class="anchor" href="#regelwerke" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Entwicklung und Reviews orientieren sich an einem Prüfkatalog zu <strong>EU AI Act, Cyber Resilience Act, DSGVO, NIS2, ISO/IEC 42001 und 27001</strong> sowie den <strong>OWASP Top 10 für LLM-Anwendungen</strong>. Das ist ein Prüfrahmen für die Entwicklung, keine Zertifizierung.</p></article></div></div>
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <div class="foot-brand"><svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><p><strong>MAID</strong> (my AI desktop) – Der White-Label-KI-Desktop für die eigene Infrastruktur – mit Sandbox, Richtlinien und Audit. </p></div>
+    <p>Texte dieser Website unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. MAID selbst ist nicht quelloffen. Keine Cookies, kein Tracking, keine externen Ressourcen.</p>
+    <nav aria-label="Rechtliches und Service"><p><a href="mitmachen.html#lizenz">Lizenz</a> · <a href="mitmachen.html#sicherheit">Sicherheitslücke melden</a> · <a href="suche.html">Suche</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=96e623e7dd" defer></script>
+</body>
+</html>

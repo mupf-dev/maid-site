@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Für Entwickler · MAID</title>
+<meta name="description" content="Code-Modus mit Git und Worktrees, parallele Unteragenten, Live-Konsole, Entwicklungsumgebung in der Sandbox, MCP, Skills, Plugins und lokale OpenAI-/Anthropic-kompatible API.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAID">
+<meta property="og:title" content="Für Entwickler · MAID">
+<meta property="og:description" content="Code-Modus mit Git und Worktrees, parallele Unteragenten, Live-Konsole, Entwicklungsumgebung in der Sandbox, MCP, Skills, Plugins und lokale OpenAI-/Anthropic-kompatible API.">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1115">
+<link rel="canonical" href="entwickler.html">
+<link rel="alternate" hreflang="de" href="entwickler.html">
+<link rel="alternate" hreflang="en" href="en/developers.html">
+<link rel="alternate" hreflang="x-default" href="entwickler.html">
+<link rel="stylesheet" href="assets/style.css?v=717cf8b9d0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="k-page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="MAID (my AI desktop) – Startseite">
+      <svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><span class="brand-text"><span class="brand-name">MAID</span><span class="brand-sub">my AI desktop · alpha</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="mainnav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="funktionen.html">Funktionen</a></li><li><a href="sicherheit.html">Sicherheit & Governance</a></li><li><a href="entwickler.html" aria-current="page">Entwickler</a></li><li><a href="white-label.html">White-Label</a></li><li><a href="vergleich.html">Vergleich</a></li><li><a href="doku/index.html">Doku</a></li><li><a href="mitmachen.html">Kontakt</a></li></ul></nav>
+    <div class="tools">
+      <form class="search" role="search" action="suche.html" method="get">
+        <label for="q" class="sr-only">Suche</label>
+        <input id="q" name="q" type="search" placeholder="Suchen …" autocomplete="off">
+      </form>
+      <a class="lang-switch" href="en/developers.html" hreflang="en" lang="en" aria-label="English version of this page"><span aria-hidden="true">EN</span><span class="lang-long" aria-hidden="true">English</span></a>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<header class="page-head"><div class="wrap"><p class="eyebrow">my AI desktop</p><h1>Für Entwickler</h1><p class="lead">Code-Modus mit Git und Worktrees, parallele Unteragenten, Live-Konsole, Entwicklungsumgebung in der Sandbox, MCP, Skills, Plugins und lokale OpenAI-/Anthropic-kompatible API.</p></div></header><div class="page with-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#code">Code-Modus</a></li><li><a href="#unteragenten">Unteragenten</a></li><li><a href="#live-konsole">Live-Konsole</a></li><li><a href="#sandbox">Entwicklungsumgebung in der Sandbox</a></li><li><a href="#mcp">MCP</a></li><li><a href="#skills">Skills, Plugins, Slash-Befehle</a></li><li><a href="#api">Lokale Entwickler-API</a></li><li><a href="#hub-api">Hub-API</a></li><li><a href="#geplant">Geplant</a></li></ol></nav><div class="content"><article class="doc"><p>MAID ist auch ein Werkzeug für agentisches Programmieren – mit denselben Leitplanken wie für alle anderen.</p>
+<h2 id="code">Code-Modus<a class="anchor" href="#code" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>Arbeitet im <strong>Git-Projekt</strong> auf dem Rechner; per Richtlinie (<em>in Arbeit</em>) auch im Container.</li><li><strong>Berechtigungsmodi</strong> für Dateizugriffe und Befehle.</li><li>Liest Projektanweisungen aus <code>CLAUDE.md</code> und <code>AGENTS.md</code>.</li><li>Integrierte <strong>Diff-Ansicht</strong>, <strong>Terminal</strong>, <strong>Worktrees</strong>, Commit und Push.</li></ul>
+<h2 id="unteragenten">Unteragenten<a class="anchor" href="#unteragenten" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Agenten starten parallel arbeitende Unteragenten, sichtbar als Karten und einzeln abbrechbar. Eigene Agenten-Typen werden als Markdown-Dateien im Projekt beschrieben (<code>.claude/agents/*.md</code>).</p>
+<h2 id="live-konsole">Live-Konsole<a class="anchor" href="#live-konsole" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Befehle, die ein Agent in der Shell ausführt, lassen sich live in <strong>tmux</strong> mitverfolgen – und bei Bedarf übernehmen.</p>
+<h2 id="sandbox">Entwicklungsumgebung in der Sandbox<a class="anchor" href="#sandbox" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Der Agenten-Container bringt Node 24 mit pnpm, Python, gcc, git, ripgrep und weitere Werkzeuge mit. Paket-Caches bleiben zwischen Läufen erhalten; optional sind <code>sudo</code> und <code>apt</code> freigebbar. Netzzugriffe laufen über den <a href="sicherheit.html#egress">Egress-Filter</a>.</p>
+<h2 id="mcp">MCP<a class="anchor" href="#mcp" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>Lokale (stdio) und entfernte (HTTP) MCP-Server: einrichten, importieren, testen.</li><li><strong>MCP-Brücke:</strong> lokale Server auch für Cloud-Sitzungen und den Telefon-Assistenten freigeben.</li><li><strong>MCP-Bundles (.mcpb)</strong> mit Signaturprüfung; zentrale Verteilung durch Admins.</li><li>Zugangsdaten werden verschlüsselt gespeichert.</li></ul>
+<h2 id="skills">Skills, Plugins, Slash-Befehle<a class="anchor" href="#skills" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Eigene Skills und Plugins aus einem Ordner oder als <code>.zip</code>; Plugins bringen Slash-Befehle mit. Mitgeliefert: Office (docx, xlsx, pptx, pdf) und die eingebaute Hilfe.</p>
+<h2 id="api">Lokale Entwickler-API<a class="anchor" href="#api" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Die Desktop-App stellt auf <code>127.0.0.1</code> eine API bereit, die zu <strong>OpenAI</strong> (Chat Completions, Models, Embeddings) und <strong>Anthropic</strong> (Messages) kompatibel ist:</p>
+<ul><li>eigene lokale Schlüssel, getrennt von den Gateway-Schlüsseln,</li><li>Weiterleitung an das Gateway der Organisation <strong>oder an ein lokales Modell</strong>,</li><li>damit lassen sich IDE-Erweiterungen, Skripte und eigene Werkzeuge anbinden, ohne Gateway-Schlüssel zu verteilen – Richtlinien und Budgets gelten weiter.</li></ul>
+<pre><span class="code-lang">sh</span><code class="lang-sh">curl http://127.0.0.1:&lt;port&gt;/v1/chat/completions \
+  -H "Authorization: Bearer &lt;lokaler Schlüssel&gt;" \
+  -H "Content-Type: application/json" \
+  -d '{"model":"&lt;modell&gt;","messages":[{"role":"user","content":"Hallo"}]}'</code></pre>
+<h2 id="hub-api">Hub-API<a class="anchor" href="#hub-api" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Der Hub beschreibt seine Schnittstelle als OpenAPI-Spezifikation; Vorlagen für den Betrieb hinter einem API-Management liegen bei.</p>
+<h2 id="geplant">Geplant<a class="anchor" href="#geplant" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Eine Kommandozeile bzw. Terminal-Oberfläche ist geplant, aber noch nicht begonnen.</p></article></div></div>
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <div class="foot-brand"><svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><p><strong>MAID</strong> (my AI desktop) – Der White-Label-KI-Desktop für die eigene Infrastruktur – mit Sandbox, Richtlinien und Audit. </p></div>
+    <p>Texte dieser Website unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. MAID selbst ist nicht quelloffen. Keine Cookies, kein Tracking, keine externen Ressourcen.</p>
+    <nav aria-label="Rechtliches und Service"><p><a href="mitmachen.html#lizenz">Lizenz</a> · <a href="mitmachen.html#sicherheit">Sicherheitslücke melden</a> · <a href="suche.html">Suche</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=96e623e7dd" defer></script>
+</body>
+</html>

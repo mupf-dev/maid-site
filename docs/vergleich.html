@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vergleich · MAID</title>
+<meta name="description" content="Sachliche Einordnung von MAID gegenüber Langdock, Claude Desktop und Open WebUI – Betrieb, White-Label, Agenten-Isolation, Governance und Modellwahl.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAID">
+<meta property="og:title" content="Vergleich · MAID">
+<meta property="og:description" content="Sachliche Einordnung von MAID gegenüber Langdock, Claude Desktop und Open WebUI – Betrieb, White-Label, Agenten-Isolation, Governance und Modellwahl.">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1115">
+<link rel="canonical" href="vergleich.html">
+<link rel="alternate" hreflang="de" href="vergleich.html">
+<link rel="alternate" hreflang="en" href="en/comparison.html">
+<link rel="alternate" hreflang="x-default" href="vergleich.html">
+<link rel="stylesheet" href="assets/style.css?v=717cf8b9d0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="k-page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="MAID (my AI desktop) – Startseite">
+      <svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><span class="brand-text"><span class="brand-name">MAID</span><span class="brand-sub">my AI desktop · alpha</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="mainnav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="funktionen.html">Funktionen</a></li><li><a href="sicherheit.html">Sicherheit & Governance</a></li><li><a href="entwickler.html">Entwickler</a></li><li><a href="white-label.html">White-Label</a></li><li><a href="vergleich.html" aria-current="page">Vergleich</a></li><li><a href="doku/index.html">Doku</a></li><li><a href="mitmachen.html">Kontakt</a></li></ul></nav>
+    <div class="tools">
+      <form class="search" role="search" action="suche.html" method="get">
+        <label for="q" class="sr-only">Suche</label>
+        <input id="q" name="q" type="search" placeholder="Suchen …" autocomplete="off">
+      </form>
+      <a class="lang-switch" href="en/comparison.html" hreflang="en" lang="en" aria-label="English version of this page"><span aria-hidden="true">EN</span><span class="lang-long" aria-hidden="true">English</span></a>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<header class="page-head"><div class="wrap"><p class="eyebrow">my AI desktop</p><h1>Vergleich</h1><p class="lead">Sachliche Einordnung von MAID gegenüber Langdock, Claude Desktop und Open WebUI – Betrieb, White-Label, Agenten-Isolation, Governance und Modellwahl.</p></div></header><div class="page with-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#ueberblick">Auf einen Blick</a></li><li><a href="#unterschiede">Wo MAID sich unterscheidet</a></li><li><a href="#grenzen">Wo andere stärker sind</a></li><li><a href="#quellen">Quellen</a></li></ol></nav><div class="content"><article class="doc"><p>Langdock, Claude Desktop und Open WebUI sind etablierte Produkte mit jeweils eigenem Schwerpunkt. Diese Seite ordnet ein, <strong>wo MAID sich unterscheidet</strong> – sachlich und mit Quellen.</p>
+<blockquote><p><strong>Stand: 1. Dezember 2026.</strong> Angaben zu anderen Produkten stammen aus deren öffentlichen Webseiten und Dokumentationen (Quellen unten). Preise, Schwellen und Funktionen ändern sich häufig – bitte vor einer Entscheidung beim jeweiligen Anbieter prüfen. Hinweise auf Fehler nehmen wir gern auf.</p></blockquote>
+<h2 id="ueberblick">Auf einen Blick<a class="anchor" href="#ueberblick" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th scope="col"></th><th scope="col">MAID</th><th scope="col">Langdock</th><th scope="col">Claude Desktop</th><th scope="col">Open WebUI</th></tr></thead><tbody><tr><td><strong>Betrieb</strong></td><td>Self-Hosted (Docker Compose); Azure im eigenen Tenant in Arbeit</td><td>SaaS (EU); eigene Cloud/On-Prem ab großen Seat-Zahlen</td><td>Client für den Cloud-Dienst; Inferenz optional über Bedrock, Vertex oder Foundry</td><td>Self-Hosted</td></tr><tr><td><strong>White-Label</strong></td><td>vollständig: Name, Logo, Installer, App-ID, Update-Server</td><td>Name, Logo, Farben anpassbar</td><td>nicht vorgesehen</td><td>ab 50 Nutzern nur mit Enterprise-Lizenz</td></tr><tr><td><strong>Desktop-App</strong></td><td>Windows, macOS, Linux + Web-App</td><td>macOS, Windows</td><td>macOS, Windows; Linux Beta</td><td>Desktop-App im frühen Alpha-Stadium</td></tr><tr><td><strong>Agenten-Isolation</strong></td><td>Container je Unterhaltung, Egress-Filter mit zentralen Listen</td><td>Agenten in der Cloud</td><td>Cowork in lokaler VM, Egress-Allowlist</td><td>konfigurationsabhängig (Container/Jupyter)</td></tr><tr><td><strong>Richtlinien</strong></td><td>≈ 40 Felder, Org → Team → Person, verbindliche Felder</td><td>Admin-Kontrollen</td><td>Admin-Steuerung von Konnektoren (Enterprise)</td><td>Rollen, Gruppen, Rechte je Ressource</td></tr><tr><td><strong>Audit</strong></td><td>Audit-Log ohne Inhalte, Nachweis je Gerät (in Arbeit)</td><td>ja</td><td>Audit-Logs und Compliance-API (Enterprise)</td><td>Datei-Log per Konfiguration</td></tr><tr><td><strong>SSO / SCIM</strong></td><td>Entra ID / –</td><td>SSO, SAML, SCIM</td><td>SSO; SCIM in Enterprise</td><td>OIDC, LDAP / SCIM 2.0</td></tr><tr><td><strong>Modelle</strong></td><td>Ihr Gateway, Hub-Relay oder lokal – je Unterhaltung</td><td>30+ Modelle, eigene Schlüssel möglich</td><td>nur Claude</td><td>viele Anbieter, Ollama</td></tr><tr><td><strong>Lokale Modelle / Offline</strong></td><td>eingebaut (llama.cpp), Ollama, LM Studio; Offline-Stufe</td><td>–</td><td>–</td><td>ja (Ollama)</td></tr><tr><td><strong>MCP</strong></td><td>lokal + entfernt, signierte Bundles, zentrale Verteilung</td><td>Remote-MCP</td><td>lokal + entfernt, Admin-Sperre</td><td>Streamable HTTP</td></tr><tr><td><strong>Telefon</strong></td><td>KI-Assistent per SIP</td><td>–</td><td>–</td><td>–</td></tr></tbody></table></div>
+<p>„–“ bedeutet: in den gesichteten Quellen nicht gefunden.</p>
+<h2 id="unterschiede">Wo MAID sich unterscheidet<a class="anchor" href="#unterschiede" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<h3 id="gebaut-fuer-den-eigenbetrieb">Gebaut für den Eigenbetrieb<a class="anchor" href="#gebaut-fuer-den-eigenbetrieb" aria-label="Link zu diesem Abschnitt">#</a></h3>
+<p>MAID ist nicht als SaaS entstanden, das man nachträglich „on-prem“ bekommt, sondern von Anfang an für den Betrieb in der eigenen Infrastruktur gebaut – ohne Mindestanzahl an Lizenzen. Hub, Audit-Log, Unterhaltungen und Modell-Schlüssel bleiben bei Ihnen.</p>
+<h3 id="echtes-white-label">Echtes White-Label<a class="anchor" href="#echtes-white-label" aria-label="Link zu diesem Abschnitt">#</a></h3>
+<p>Neben Name, Logo und Farben zur Laufzeit lassen sich <strong>eigene Installer</strong> mit eigener App-ID und eigenem Update-Server bauen. Damit kann ein IT-Dienstleister MAID als eigenes Produkt ausliefern – je Kunde getrennt.</p>
+<h3 id="agenten-technisch-eingehegt">Agenten technisch eingehegt<a class="anchor" href="#agenten-technisch-eingehegt" aria-label="Link zu diesem Abschnitt">#</a></h3>
+<p>Statt sich nur auf Freigabedialoge zu verlassen, laufen Agenten in <strong>einem Container je Unterhaltung</strong> – lokal wie in der Cloud – und erreichen das Netz nur über einen Egress-Filter, den die Organisation zentral steuert.</p>
+<h3 id="lokal-und-cloud-in-einer-oberflaeche">Lokal und Cloud in einer Oberfläche<a class="anchor" href="#lokal-und-cloud-in-einer-oberflaeche" aria-label="Link zu diesem Abschnitt">#</a></h3>
+<p>Die Modellquelle wird <strong>je Unterhaltung</strong> gewählt. Lokale Unterhaltungen bleiben dauerhaft lokal; die Offline-Stufe lässt keine Verbindung nach außen zu. So können sensible und alltägliche Aufgaben in derselben App laufen.</p>
+<h3 id="desktop-web-und-telefon-aus-einem-guss">Desktop, Web und Telefon aus einem Guss<a class="anchor" href="#desktop-web-und-telefon-aus-einem-guss" aria-label="Link zu diesem Abschnitt">#</a></h3>
+<p>Eine Installation bedient Desktop-Apps, die Web-App und einen Telefon-Assistenten – mit denselben Richtlinien, Werkzeugen und demselben Audit-Log.</p>
+<h2 id="grenzen">Wo andere stärker sind<a class="anchor" href="#grenzen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li><strong>SCIM</strong> und <strong>SAML</strong> bieten Langdock, Claude (Enterprise) und Open WebUI; MAID unterstützt derzeit nur Entra ID.</li><li><strong>Modellauswahl:</strong> Langdock und Open WebUI binden sehr viele Anbieter direkt ein; MAID setzt auf ein OpenAI-kompatibles Gateway und ist für Agenten vor allem mit Claude-Modellen erprobt.</li><li><strong>Reife:</strong> MAID ist eine Vorabversion (0.0.x). Die Code-Signatur der Installer ist noch nicht aktiv.</li><li><strong>Community:</strong> Open WebUI hat eine große Open-Source-Community; der Code von MAID ist nicht öffentlich.</li></ul>
+<h2 id="quellen">Quellen<a class="anchor" href="#quellen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>Langdock: <a href="https://langdock.com/enterprise" rel="noopener">Enterprise</a>, <a href="https://langdock.com/pricing" rel="noopener">Preise</a>, <a href="https://langdock.com/products/desktop" rel="noopener">Desktop-App</a>, <a href="https://docs.langdock.com/en/using-langdock/guides/integrations/mcp/mcp.md" rel="noopener">MCP</a></li><li>Claude: <a href="https://claude.com/pricing" rel="noopener">Preise und Pläne</a>, <a href="https://claude.com/docs/third-party/claude-desktop/overview" rel="noopener">Claude Desktop mit Drittanbieter-Clouds</a>, <a href="https://claude.com/docs/cowork/guide/network-access.md" rel="noopener">Cowork-Netzzugriff</a>, <a href="https://claude.com/download" rel="noopener">Download</a></li><li>Open WebUI: <a href="https://docs.openwebui.com/license/" rel="noopener">Lizenz</a>, <a href="https://docs.openwebui.com/features/" rel="noopener">Funktionen</a>, <a href="https://docs.openwebui.com/features/authentication-access/auth/scim" rel="noopener">SCIM</a>, <a href="https://github.com/open-webui/desktop/releases" rel="noopener">Desktop-App</a></li></ul></article></div></div>
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <div class="foot-brand"><svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><p><strong>MAID</strong> (my AI desktop) – Der White-Label-KI-Desktop für die eigene Infrastruktur – mit Sandbox, Richtlinien und Audit. </p></div>
+    <p>Texte dieser Website unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. MAID selbst ist nicht quelloffen. Keine Cookies, kein Tracking, keine externen Ressourcen.</p>
+    <nav aria-label="Rechtliches und Service"><p><a href="mitmachen.html#lizenz">Lizenz</a> · <a href="mitmachen.html#sicherheit">Sicherheitslücke melden</a> · <a href="suche.html">Suche</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=96e623e7dd" defer></script>
+</body>
+</html>

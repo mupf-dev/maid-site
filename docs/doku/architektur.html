@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Architektur · MAID</title>
+<meta name="description" content="Aufbau von MAID – Desktop-App, Web-App und Hub, Modellquellen, Sandbox und Egress-Filter, Datenflüsse.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAID">
+<meta property="og:title" content="Architektur · MAID">
+<meta property="og:description" content="Aufbau von MAID – Desktop-App, Web-App und Hub, Modellquellen, Sandbox und Egress-Filter, Datenflüsse.">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1115">
+<link rel="canonical" href="../doku/architektur.html">
+<link rel="alternate" hreflang="de" href="../doku/architektur.html">
+<link rel="alternate" hreflang="en" href="../en/docs/architecture.html">
+<link rel="alternate" hreflang="x-default" href="../doku/architektur.html">
+<link rel="stylesheet" href="../assets/style.css?v=717cf8b9d0">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="k-doc">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="../index.html" aria-label="MAID (my AI desktop) – Startseite">
+      <svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><span class="brand-text"><span class="brand-name">MAID</span><span class="brand-sub">my AI desktop · alpha</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="mainnav" aria-label="Hauptnavigation"><ul><li><a href="../index.html">Start</a></li><li><a href="../funktionen.html">Funktionen</a></li><li><a href="../sicherheit.html">Sicherheit & Governance</a></li><li><a href="../entwickler.html">Entwickler</a></li><li><a href="../white-label.html">White-Label</a></li><li><a href="../vergleich.html">Vergleich</a></li><li><a href="../doku/index.html" aria-current="page">Doku</a></li><li><a href="../mitmachen.html">Kontakt</a></li></ul></nav>
+    <div class="tools">
+      <form class="search" role="search" action="../suche.html" method="get">
+        <label for="q" class="sr-only">Suche</label>
+        <input id="q" name="q" type="search" placeholder="Suchen …" autocomplete="off">
+      </form>
+      <a class="lang-switch" href="../en/docs/architecture.html" hreflang="en" lang="en" aria-label="English version of this page"><span aria-hidden="true">EN</span><span class="lang-long" aria-hidden="true">English</span></a>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<header class="page-head"><div class="wrap"><nav class="crumbs" aria-label="Brotkrumen"><ol><li><a href="../index.html">Start</a></li><li><a href="index.html">Dokumentation</a></li><li><span aria-current="page">Architektur</span></li></ol></nav><p class="eyebrow">Architektur &amp; Sicherheit</p><h1>Architektur</h1><p class="lead">Aufbau von MAID – Desktop-App, Web-App und Hub, Modellquellen, Sandbox und Egress-Filter, Datenflüsse.</p><p class="meta">Aufbereitet aus: Betriebshandbuch</p></div></header><div class="page with-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#bausteine">Bausteine</a></li><li><a href="#datenfluss-einer-agenten-anfrage">Datenfluss einer Agenten-Anfrage</a></li><li><a href="#modellquellen">Modellquellen</a></li><li><a href="#cloud-sitzungen">Cloud-Sitzungen</a></li><li><a href="#betrieb">Betrieb</a></li></ol></nav><div class="content"><article class="doc"><h2 id="bausteine">Bausteine<a class="anchor" href="#bausteine" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Baustein</th><th scope="col">Aufgabe</th></tr></thead><tbody><tr><td><strong>Desktop-App</strong></td><td>Electron-App für Windows, macOS und Linux: Chat, Cowork, Code, lokale Modelle, lokale Entwickler-API, Sandbox-Steuerung</td></tr><tr><td><strong>Web-App</strong></td><td>PWA im Browser, auch mobil, mit Web-Push</td></tr><tr><td><strong>Hub</strong></td><td>Server in Ihrer Infrastruktur: Anmeldung (Entra ID), Richtlinien, Audit-Log, Cloud-Sitzungen, Artefakte und Freigaben, geplante Aufgaben, Telefon, LLM-Relay</td></tr><tr><td><strong>Agenten-Container</strong></td><td>ein Container je Agenten-Unterhaltung – auf dem Rechner oder auf dem Server</td></tr><tr><td><strong>Egress-Filter</strong></td><td>einziger Weg der Sandbox ins Netz: Modell-Gateway und freigegebene Ziele</td></tr><tr><td><strong>Modell-Gateway</strong></td><td>Ihr OpenAI-kompatibles Gateway (z. B. LiteLLM) – oder lokale Modelle</td></tr></tbody></table></div>
+<h2 id="datenfluss-einer-agenten-anfrage">Datenfluss einer Agenten-Anfrage<a class="anchor" href="#datenfluss-einer-agenten-anfrage" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ol><li>Die Desktop-App lädt beim Start die wirksame <strong>Richtlinie</strong> vom Hub und meldet, welche Version sie anwendet.</li><li>Die Person wählt <strong>Modus</strong> und <strong>Modellquelle</strong> (lokal, Gateway, Hub).</li><li>Der Agent startet in einem <strong>Container</strong>, der nur den Arbeitsordner sieht.</li><li>Werkzeugaufrufe gehen durch den <strong>Berechtigungsdialog</strong>; gesperrte Werkzeuge stehen nicht zur Verfügung.</li><li>Netzzugriffe laufen über den <strong>Egress-Filter</strong>; gesperrte Ziele werden abgewiesen und protokolliert.</li><li>Modellanfragen gehen an das Gateway – bei der Quelle <em>Hub</em> über das <strong>LLM-Relay</strong>, das Modell, Budget und Rate prüft, sodass der Client keinen Modell-Schlüssel braucht.</li><li>Relevante Ereignisse landen im <strong>Audit-Log</strong> des Hubs – ohne Inhalte und ohne Schlüssel.</li></ol>
+<h2 id="modellquellen">Modellquellen<a class="anchor" href="#modellquellen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Quelle</th><th scope="col">Weg</th><th scope="col">Schlüssel liegt</th></tr></thead><tbody><tr><td>Lokal</td><td>Desktop → llama.cpp / Ollama / LM Studio</td><td>–</td></tr><tr><td>Gateway</td><td>Desktop → Gateway</td><td>persönlicher virtueller Schlüssel im Schlüsselspeicher des Betriebssystems</td></tr><tr><td>Hub</td><td>Desktop/Web → Hub (Relay) → Gateway</td><td>nur im Backend</td></tr></tbody></table></div>
+<h2 id="cloud-sitzungen">Cloud-Sitzungen<a class="anchor" href="#cloud-sitzungen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Cloud-Unterhaltungen laufen in eigenen Containern auf dem Server. Der Hub startet sie über einen filternden Proxy und hat selbst keinen direkten Zugriff auf den Container-Daemon. Unterhaltungen lassen sich zwischen Rechner und Cloud übergeben – außer lokalen Unterhaltungen, die dauerhaft lokal bleiben.</p>
+<h2 id="betrieb">Betrieb<a class="anchor" href="#betrieb" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Der Hub läuft als Docker-Compose-Installation mit Reverse Proxy (TLS), Datenbank, Backup-Dienst und Update-Server für die Desktop-Pakete. Mehr unter <a href="../white-label.html">White-Label &amp; Betrieb</a>.</p></article><nav class="pager" aria-label="Weitere Seiten"><span></span></nav></div></div>
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <div class="foot-brand"><svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><p><strong>MAID</strong> (my AI desktop) – Der White-Label-KI-Desktop für die eigene Infrastruktur – mit Sandbox, Richtlinien und Audit. </p></div>
+    <p>Texte dieser Website unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. MAID selbst ist nicht quelloffen. Keine Cookies, kein Tracking, keine externen Ressourcen.</p>
+    <nav aria-label="Rechtliches und Service"><p><a href="../mitmachen.html#lizenz">Lizenz</a> · <a href="../mitmachen.html#sicherheit">Sicherheitslücke melden</a> · <a href="../suche.html">Suche</a> · <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p></nav>
+  </div>
+</footer>
+<script src="../assets/site.js?v=96e623e7dd" defer></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>White-Label &amp; Betrieb · MAID</title>
+<meta name="description" content="MAID unter eigenem Namen ausliefern – Erscheinungsbild zur Laufzeit, eigene Installer mit eigener App-ID und eigenem Update-Server, Self-Hosting per Docker Compose.">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MAID">
+<meta property="og:title" content="White-Label &amp; Betrieb · MAID">
+<meta property="og:description" content="MAID unter eigenem Namen ausliefern – Erscheinungsbild zur Laufzeit, eigene Installer mit eigener App-ID und eigenem Update-Server, Self-Hosting per Docker Compose.">
+<meta property="og:locale" content="de_DE">
+<meta name="theme-color" content="#0e1115">
+<link rel="canonical" href="white-label.html">
+<link rel="alternate" hreflang="de" href="white-label.html">
+<link rel="alternate" hreflang="en" href="en/white-label.html">
+<link rel="alternate" hreflang="x-default" href="white-label.html">
+<link rel="stylesheet" href="assets/style.css?v=717cf8b9d0">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+</head>
+<body class="k-page">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html" aria-label="MAID (my AI desktop) – Startseite">
+      <svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><span class="brand-text"><span class="brand-name">MAID</span><span class="brand-sub">my AI desktop · alpha</span></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="hauptnav">Menü</button>
+    <nav id="hauptnav" class="mainnav" aria-label="Hauptnavigation"><ul><li><a href="index.html">Start</a></li><li><a href="funktionen.html">Funktionen</a></li><li><a href="sicherheit.html">Sicherheit & Governance</a></li><li><a href="entwickler.html">Entwickler</a></li><li><a href="white-label.html" aria-current="page">White-Label</a></li><li><a href="vergleich.html">Vergleich</a></li><li><a href="doku/index.html">Doku</a></li><li><a href="mitmachen.html">Kontakt</a></li></ul></nav>
+    <div class="tools">
+      <form class="search" role="search" action="suche.html" method="get">
+        <label for="q" class="sr-only">Suche</label>
+        <input id="q" name="q" type="search" placeholder="Suchen …" autocomplete="off">
+      </form>
+      <a class="lang-switch" href="en/white-label.html" hreflang="en" lang="en" aria-label="English version of this page"><span aria-hidden="true">EN</span><span class="lang-long" aria-hidden="true">English</span></a>
+    </div>
+  </div>
+</header>
+<main id="inhalt" tabindex="-1">
+<header class="page-head"><div class="wrap"><p class="eyebrow">my AI desktop</p><h1>White-Label &amp; Betrieb</h1><p class="lead">MAID unter eigenem Namen ausliefern – Erscheinungsbild zur Laufzeit, eigene Installer mit eigener App-ID und eigenem Update-Server, Self-Hosting per Docker Compose.</p></div></header><div class="page with-toc"><nav class="toc" aria-label="Inhalt dieser Seite"><p class="toc-title">Auf dieser Seite</p><ol><li><a href="#laufzeit">Erscheinungsbild zur Laufzeit</a></li><li><a href="#installer">Eigene Installer</a></li><li><a href="#self-hosting">Self-Hosting</a></li><li><a href="#voraussetzungen">Was Sie mitbringen</a></li><li><a href="#updates">Updates</a></li></ol></nav><div class="content"><article class="doc"><p>MAID ist von Grund auf als <strong>White-Label-Produkt</strong> gebaut: Der Kern ist neutral, jedes Erscheinungsbild kommt aus der Konfiguration. Das Produkt, das Ihre Nutzer sehen, trägt Ihren Namen.</p>
+<h2 id="laufzeit">Erscheinungsbild zur Laufzeit<a class="anchor" href="#laufzeit" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Admins ändern im Hub – ohne Neuinstallation der Clients –</p>
+<ul><li>Produktname und Kurzname,</li><li>Firmenname,</li><li>Logo und App-Symbol,</li><li>Akzentfarbe,</li><li>Texte wie Fußzeile, Datenschutzhinweis und Support-Kontakt.</li></ul>
+<p>Desktop und Web übernehmen die Änderungen automatisch.</p>
+<h2 id="installer">Eigene Installer<a class="anchor" href="#installer" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Ein <strong>Markenprofil</strong> legt beim Bauen fest:</p>
+<div class="table-wrap"><table><thead><tr><th scope="col">Angabe</th><th scope="col">Wirkung</th></tr></thead><tbody><tr><td>Produktname</td><td>Installer, Startmenü, Fenstertitel, Datenordner</td></tr><tr><td>App-ID</td><td>eigene Identität im Betriebssystem, parallel installierbar zu anderen Marken</td></tr><tr><td>Symbol</td><td>App- und Installer-Symbol</td></tr><tr><td>Update-Server</td><td>Auto-Update kommt von Ihrem Server</td></tr><tr><td>Hub-Adresse</td><td>vorbelegte Verbindung zur eigenen Installation</td></tr></tbody></table></div>
+<p>Gebaut werden Installer für <strong>Windows</strong>, Pakete für <strong>macOS</strong> (Apple Silicon und Intel) und ein <strong>AppImage für Linux</strong>; vor jeder Veröffentlichung laufen automatische Prüfungen und Rauchtests der fertigen Pakete.</p>
+<h2 id="self-hosting">Self-Hosting<a class="anchor" href="#self-hosting" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li><strong>Docker Compose</strong> mit Profilen, Reverse Proxy mit TLS, Health- und Ready-Endpunkten.</li><li><strong>Backup und Restore</strong> eingebaut.</li><li>Betrieb <strong>hinter API-Management</strong> mit Basis-Pfad, Abo-Schlüssel, vertrauenswürdigen Proxys, Unternehmens-Proxy und eigener Zertifizierungsstelle.</li><li><em>In Arbeit:</em> <strong>Azure im eigenen Tenant</strong> – Terraform-Vorlagen für eine vollständig private Installation hinter API-Management und Application Gateway, mit Key Vault und Skalierung auf null. Bisher nur gegen Testumgebungen geprüft.</li></ul>
+<h2 id="voraussetzungen">Was Sie mitbringen<a class="anchor" href="#voraussetzungen" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<ul><li>einen Server oder eine VM für den Hub (Linux, Docker),</li><li>ein Modell-Gateway (z. B. LiteLLM) oder lokale Modelle,</li><li>für Anmeldung mit Firmenkonto: Microsoft Entra ID,</li><li>optional einen SIP-Anschluss für den Telefon-Assistenten.</li></ul>
+<h2 id="updates">Updates<a class="anchor" href="#updates" aria-label="Link zu diesem Abschnitt">#</a></h2>
+<p>Desktop-Clients unter Windows und Linux aktualisieren sich automatisch vom Update-Server der Marke. Eine Versionsseite mit „Was ist neu“ ist in Desktop und Web eingebaut; per Richtlinie lässt sich eine Mindestversion erzwingen.</p></article></div></div>
+</main>
+<footer class="site-footer">
+  <div class="bar">
+    <div class="foot-brand"><svg class="logo" viewBox="0 0 512 512" width="28" height="28" aria-hidden="true" focusable="false"><rect x="16" y="16" width="480" height="480" rx="112" fill="#F76707"/><path d="M146 176 L132 92 L206 140 Z M366 176 L380 92 L306 140 Z" fill="#FFF4E6"/><path d="M256 120 C352 120 392 186 392 268 C392 364 330 424 256 424 C182 424 120 364 120 268 C120 186 160 120 256 120 Z" fill="#FFF4E6"/><circle cx="204" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="308" cy="236" r="54" fill="#fff" stroke="#C2410C" stroke-width="12"/><circle cx="212" cy="240" r="26" fill="#3B1F0E"/><circle cx="300" cy="240" r="26" fill="#3B1F0E"/><path d="M256 270 L236 294 L256 322 L276 294 Z" fill="#E8590C"/></svg><p><strong>MAID</strong> (my AI desktop) – Der White-Label-KI-Desktop für die eigene Infrastruktur – mit Sandbox, Richtlinien und Audit. </p></div>
+    <p>Texte dieser Website unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. MAID selbst ist nicht quelloffen. Keine Cookies, kein Tracking, keine externen Ressourcen.</p>
+    <nav aria-label="Rechtliches und Service"><p><a href="mitmachen.html#lizenz">Lizenz</a> · <a href="mitmachen.html#sicherheit">Sicherheitslücke melden</a> · <a href="suche.html">Suche</a> · <a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></nav>
+  </div>
+</footer>
+<script src="assets/site.js?v=96e623e7dd" defer></script>
+</body>
+</html>
