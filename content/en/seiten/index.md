@@ -66,6 +66,23 @@ de: index
   </ul>
 </div>
 
+<section class="section" aria-labelledby="interface">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">The interface</p>
+      <h2 id="interface">One desktop for chat, cowork and code.</h2>
+      <p>Projects, folders and pinned conversations on the left, the work on the right – local, through your gateway or in the cloud.</p>
+    </div>
+<figure class="shot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/img/ui/start-dunkel.webp" width="1200" height="820">
+    <img src="../assets/img/ui/start-hell.webp" width="1200" height="820" loading="lazy" decoding="async" alt="Start view of the MAID desktop app: projects, pinned conversations and folders with sample chats such as holiday planning, an offer for a customer and a Q4 market analysis on the left, the input box with the Chat, Cowork and Code modes and the model picker on the right. The UI is in German.">
+  </picture>
+  <figcaption>Desktop app on Linux – real interface (in German), fictitious sample data.</figcaption>
+</figure>
+  </div>
+</section>
+
 <section class="section" aria-labelledby="principles">
   <div class="wrap">
     <div class="section-head">

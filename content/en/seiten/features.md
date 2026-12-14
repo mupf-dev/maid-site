@@ -21,6 +21,16 @@ telephony and the sharing of results.
 
 While an agent is working, you can send follow-up messages; several conversations run at the same time.
 
+::: html
+<figure class="shot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/img/ui/agenten-dunkel.webp" width="1280" height="900">
+    <img src="../assets/img/ui/agenten-hell.webp" width="1280" height="900" loading="lazy" decoding="async" alt="MAID desktop app with a conversation in which three subagents worked in parallel: the agents panel on the right lists reviewing docs and evaluating tests (done) and checking dependencies (cancelled), each with duration, tokens and tool calls. The UI is in German.">
+  </picture>
+  <figcaption>Subagents in the agents panel – real interface (in German), fictitious sample data.</figcaption>
+</figure>
+:::
+
 ## Cloud sessions
 
 Agent conversations can continue on the hub even when the laptop lid is closed. A conversation can be handed over

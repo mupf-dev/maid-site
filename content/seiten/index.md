@@ -65,6 +65,23 @@ hero: ja
   </ul>
 </div>
 
+<section class="section" aria-labelledby="oberflaeche">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Die Oberfläche</p>
+      <h2 id="oberflaeche">Ein Desktop für Chat, Cowork und Code.</h2>
+      <p>Projekte, Ordner und angepinnte Unterhaltungen links, die Arbeit rechts – lokal, über Ihr Gateway oder in der Cloud.</p>
+    </div>
+<figure class="shot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/img/ui/start-dunkel.webp" width="1200" height="820">
+    <img src="assets/img/ui/start-hell.webp" width="1200" height="820" loading="lazy" decoding="async" alt="Startansicht der MAID-Desktop-App: links Projekte, angepinnte Unterhaltungen und Ordner mit Beispielchats wie Urlaubsplanung, Angebot Kunde A und Marktanalyse Q4, rechts das Eingabefeld mit den Modi Chat, Cowork und Code sowie der Modellwahl.">
+  </picture>
+  <figcaption>Desktop-App unter Linux – echte Oberfläche, fiktive Beispieldaten.</figcaption>
+</figure>
+  </div>
+</section>
+
 <section class="section" aria-labelledby="prinzipien">
   <div class="wrap">
     <div class="section-head">

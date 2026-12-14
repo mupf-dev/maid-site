@@ -20,6 +20,16 @@ Telefon und das Teilen von Ergebnissen.
 
 Während ein Agent arbeitet, lassen sich Nachrichten nachschieben; mehrere Unterhaltungen laufen gleichzeitig.
 
+::: html
+<figure class="shot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/img/ui/agenten-dunkel.webp" width="1280" height="900">
+    <img src="assets/img/ui/agenten-hell.webp" width="1280" height="900" loading="lazy" decoding="async" alt="MAID-Desktop-App mit einer Unterhaltung, in der drei Unteragenten parallel gearbeitet haben: rechts das Agenten-Panel mit „Doku durchsehen“ und „Tests auswerten“ (fertig) sowie „Abhängigkeiten prüfen“ (abgebrochen), je mit Dauer, Tokens und Werkzeugaufrufen.">
+  </picture>
+  <figcaption>Unteragenten im Agenten-Panel – echte Oberfläche, fiktive Beispieldaten.</figcaption>
+</figure>
+:::
+
 ## Cloud-Sitzungen
 
 Agenten-Unterhaltungen können auf dem Hub weiterlaufen, auch wenn der Rechner zugeklappt ist. Eine Unterhaltung lässt
