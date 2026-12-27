@@ -8,7 +8,7 @@ MAID is also a tool for agentic programming – with the same guardrails as for 
 
 ## Code mode {#code}
 
-- Works in the **Git project** on your computer; by policy (*in progress*) also in the container.
+- Works in the **Git project** on your computer; by policy also in the container.
 - **Permission modes** for file access and commands.
 - Reads project instructions from `CLAUDE.md` and `AGENTS.md`.
 - Integrated **diff view**, **terminal**, **worktrees**, commit and push.

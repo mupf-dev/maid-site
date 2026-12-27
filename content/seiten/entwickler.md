@@ -7,7 +7,7 @@ MAID ist auch ein Werkzeug für agentisches Programmieren – mit denselben Leit
 
 ## Code-Modus {#code}
 
-- Arbeitet im **Git-Projekt** auf dem Rechner; per Richtlinie (*in Arbeit*) auch im Container.
+- Arbeitet im **Git-Projekt** auf dem Rechner; per Richtlinie auch im Container.
 - **Berechtigungsmodi** für Dateizugriffe und Befehle.
 - Liest Projektanweisungen aus `CLAUDE.md` und `AGENTS.md`.
 - Integrierte **Diff-Ansicht**, **Terminal**, **Worktrees**, Commit und Push.

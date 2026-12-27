@@ -18,7 +18,7 @@ decides what it is allowed to do.
 - Unprivileged, only individual capabilities, only the working folder is visible.
 - **Strict mode:** read-only root file system, all capabilities dropped, `no-new-privileges`.
 - Limits for memory, CPU, processes and temporary storage are configurable.
-- *In progress:* the “Sandbox for Code” policy forces Code mode into the container as well.
+- The “Sandbox for Code” policy forces Code mode into the container as well.
 - **Cloud:** every cloud conversation gets its own container. The hub itself has no access to the
   Docker socket, only via a filtering proxy; a verification script demonstrates the isolation.
 
@@ -27,7 +27,7 @@ decides what it is allowed to do.
 The sandbox can reach only the model gateway and approved destinations. Everything else is rejected with
 **403 and a reason**.
 
-*In progress:* central network rules of the organization –
+Central network rules of the organization –
 
 - allowlist and blocklist,
 - four egress modes up to **“Model only”**,
@@ -57,7 +57,7 @@ Around **40 policy fields**, including:
 
 Policies are merged from **default → organization → team → person**. Fields can be marked as
 **enforced**, and a preview shows the effective policy for each person. Templates: *Strict*, *Standard*,
-*Developer*, *Local only* and (in progress) *Compliance*.
+*Developer*, *Local only* and *Compliance*.
 
 Outdated desktop versions below the minimum version no longer receive data or keys.
 
@@ -70,7 +70,8 @@ available at all. Plugins cannot bypass this dialog.
 
 - **Audit log** for sign-ins, approvals, MCP calls, changes to policies, budgets, extensions and
   projects – **without content and without keys**. Retention is configurable (default 365 days).
-- *In progress:* **evidence per device** – “policy applied / outdated”, “sandbox missing” – and a log of blocked
+- **Tamper evidence:** entries form a hash chain, and verifying it reveals changes.
+- **Evidence per device** – “policy applied / outdated”, “sandbox missing” – and a log of blocked
   destinations from sandbox, WebFetch, browser and cloud.
 - The LLM relay logs metadata only.
 
@@ -78,6 +79,7 @@ available at all. Plugins cannot bypass this dialog.
 
 - **Microsoft Entra ID** (SSO): admin role via an app role, Entra groups become teams; local teams and
   blocking people are possible. Terraform templates for the app registration are included.
+- **SCIM 2.0** from Entra ID: people and groups are created, updated and blocked automatically.
 - Roles *Admin* and *Member*, additional permissions for telephony and project reporting, an emergency admin that cannot be blocked.
 - **Budgets** per person, team and organization via personal virtual gateway keys – or IT manages
   its central gateway itself.

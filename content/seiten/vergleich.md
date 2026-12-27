@@ -19,8 +19,8 @@ ordnet ein, **wo MAID sich unterscheidet** – sachlich und mit Quellen.
 | **Desktop-App** | Windows, macOS, Linux + Web-App | macOS, Windows | macOS, Windows; Linux Beta | Desktop-App im frühen Alpha-Stadium |
 | **Agenten-Isolation** | Container je Unterhaltung, Egress-Filter mit zentralen Listen | Agenten in der Cloud | Cowork in lokaler VM, Egress-Allowlist | konfigurationsabhängig (Container/Jupyter) |
 | **Richtlinien** | ≈ 40 Felder, Org → Team → Person, verbindliche Felder | Admin-Kontrollen | Admin-Steuerung von Konnektoren (Enterprise) | Rollen, Gruppen, Rechte je Ressource |
-| **Audit** | Audit-Log ohne Inhalte, Nachweis je Gerät (in Arbeit) | ja | Audit-Logs und Compliance-API (Enterprise) | Datei-Log per Konfiguration |
-| **SSO / SCIM** | Entra ID / – | SSO, SAML, SCIM | SSO; SCIM in Enterprise | OIDC, LDAP / SCIM 2.0 |
+| **Audit** | Audit-Log ohne Inhalte, manipulationsgeschützt (Hash-Kette), Nachweis je Gerät | ja | Audit-Logs und Compliance-API (Enterprise) | Datei-Log per Konfiguration |
+| **SSO / SCIM** | Entra ID / SCIM 2.0 | SSO, SAML, SCIM | SSO; SCIM in Enterprise | OIDC, LDAP / SCIM 2.0 |
 | **Modelle** | Ihr Gateway, Hub-Relay oder lokal – je Unterhaltung | 30+ Modelle, eigene Schlüssel möglich | nur Claude | viele Anbieter, Ollama |
 | **Lokale Modelle / Offline** | eingebaut (llama.cpp), Ollama, LM Studio; Offline-Stufe | – | – | ja (Ollama) |
 | **MCP** | lokal + entfernt, signierte Bundles, zentrale Verteilung | Remote-MCP | lokal + entfernt, Admin-Sperre | Streamable HTTP |
@@ -58,7 +58,7 @@ Werkzeugen und demselben Audit-Log.
 
 ## Wo andere stärker sind {#grenzen}
 
-- **SCIM** und **SAML** bieten Langdock, Claude (Enterprise) und Open WebUI; MAID unterstützt derzeit nur Entra ID.
+- **SAML** und weitere Identitätsanbieter: MAID unterstützt derzeit nur Entra ID, mit SCIM 2.0.
 - **Modellauswahl:** Langdock und Open WebUI binden sehr viele Anbieter direkt ein; MAID setzt auf ein
   OpenAI-kompatibles Gateway und ist für Agenten vor allem mit Claude-Modellen erprobt.
 - **Reife:** MAID ist eine Vorabversion (0.0.x). Die Code-Signatur der Installer ist noch nicht aktiv.

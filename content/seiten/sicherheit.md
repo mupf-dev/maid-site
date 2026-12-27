@@ -17,7 +17,7 @@ Organisation fest.
 - Nicht privilegiert, nur einzelne Rechte, nur der Arbeitsordner ist sichtbar.
 - **Strenger Modus:** schreibgeschütztes Root-Dateisystem, alle Rechte entzogen, `no-new-privileges`.
 - Grenzen für Speicher, CPU, Prozesse und temporären Speicher einstellbar.
-- *In Arbeit:* Die Richtlinie „Sandbox für Code“ zwingt auch den Code-Modus in den Container.
+- Die Richtlinie „Sandbox für Code“ zwingt auch den Code-Modus in den Container.
 - **Cloud:** Jede Cloud-Unterhaltung bekommt einen eigenen Container. Der Hub selbst hat keinen Zugriff auf den
   Docker-Socket, sondern nur über einen filternden Proxy; ein Prüfskript belegt die Isolation.
 
@@ -26,7 +26,7 @@ Organisation fest.
 Die Sandbox erreicht nur das Modell-Gateway und freigegebene Ziele. Alles andere wird mit **403 und Begründung**
 abgewiesen.
 
-*In Arbeit:* zentrale Netzregeln der Organisation –
+Zentrale Netzregeln der Organisation –
 
 - Freigabe- und Sperrliste,
 - vier Egress-Modi bis **„Nur das Modell“**,
@@ -56,7 +56,7 @@ Rund **40 Richtlinienfelder**, unter anderem:
 
 Richtlinien werden von **Standard → Organisation → Team → Person** zusammengeführt. Felder lassen sich als
 **verbindlich** markieren, eine Vorschau zeigt die wirksame Richtlinie je Person. Vorlagen: *Streng*, *Standard*,
-*Entwickler*, *Nur lokal* und (in Arbeit) *Compliance*.
+*Entwickler*, *Nur lokal* und *Compliance*.
 
 Veraltete Desktop-Versionen unterhalb der Mindestversion bekommen keine Daten und keine Schlüssel mehr.
 
@@ -69,7 +69,8 @@ verfügbar. Plugins können diesen Dialog nicht umgehen.
 
 - **Audit-Log** für Anmeldungen, Freigaben, MCP-Aufrufe, Änderungen an Richtlinien, Budgets, Erweiterungen und
   Projekten – **ohne Inhalte und ohne Schlüssel**. Aufbewahrung einstellbar (Standard 365 Tage).
-- *In Arbeit:* **Nachweis je Gerät** – „Richtlinie angewendet / veraltet“, „Sandbox fehlt“ – und Protokoll gesperrter
+- **Manipulationsschutz:** Die Einträge bilden eine Hash-Kette, deren Prüfung Veränderungen anzeigt.
+- **Nachweis je Gerät** – „Richtlinie angewendet / veraltet“, „Sandbox fehlt“ – und Protokoll gesperrter
   Ziele aus Sandbox, WebFetch, Browser und Cloud.
 - Das LLM-Relay protokolliert nur Metadaten.
 
@@ -77,6 +78,7 @@ verfügbar. Plugins können diesen Dialog nicht umgehen.
 
 - **Microsoft Entra ID** (SSO): Admin-Rolle über eine App-Rolle, Entra-Gruppen werden zu Teams; lokale Teams und
   das Sperren von Personen sind möglich. Terraform-Vorlagen für die App-Registrierung liegen bei.
+- **SCIM 2.0** aus Entra ID: Personen und Gruppen werden automatisch angelegt, geändert und gesperrt.
 - Rollen *Admin* und *Mitglied*, Zusatzrechte für Telefon und Projekt-Reporting, ein nicht sperrbarer Notfall-Admin.
 - **Budgets** je Person, Team und Organisation über persönliche virtuelle Gateway-Schlüssel – oder die IT verwaltet
   ihr zentrales Gateway selbst.

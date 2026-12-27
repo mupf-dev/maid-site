@@ -20,8 +20,8 @@ shows **where MAID differs** – objectively and with sources.
 | **Desktop app** | Windows, macOS, Linux + web app | macOS, Windows | macOS, Windows; Linux beta | desktop app in early alpha |
 | **Agent isolation** | container per conversation, egress filter with central lists | agents in the cloud | Cowork in a local VM, egress allowlist | depends on configuration (container/Jupyter) |
 | **Policies** | ≈ 40 fields, org → team → person, enforced fields | admin controls | admin control of connectors (Enterprise) | roles, groups, permissions per resource |
-| **Audit** | audit log without content, evidence per device (in progress) | yes | audit logs and Compliance API (Enterprise) | file log via configuration |
-| **SSO / SCIM** | Entra ID / – | SSO, SAML, SCIM | SSO; SCIM in Enterprise | OIDC, LDAP / SCIM 2.0 |
+| **Audit** | audit log without content, tamper-evident (hash chain), evidence per device | yes | audit logs and Compliance API (Enterprise) | file log via configuration |
+| **SSO / SCIM** | Entra ID / SCIM 2.0 | SSO, SAML, SCIM | SSO; SCIM in Enterprise | OIDC, LDAP / SCIM 2.0 |
 | **Models** | your gateway, hub relay or local – per conversation | 30+ models, own keys possible | Claude only | many providers, Ollama |
 | **Local models / offline** | built in (llama.cpp), Ollama, LM Studio; offline level | – | – | yes (Ollama) |
 | **MCP** | local + remote, signed bundles, central distribution | remote MCP | local + remote, admin block | Streamable HTTP |
@@ -59,7 +59,7 @@ tools and the same audit log.
 
 ## Where others are stronger {#limitations}
 
-- **SCIM** and **SAML** are offered by Langdock, Claude (Enterprise) and Open WebUI; MAID currently supports Entra ID only.
+- **SAML** and other identity providers: MAID currently supports Entra ID only, with SCIM 2.0.
 - **Model choice:** Langdock and Open WebUI integrate a very large number of providers directly; MAID relies on an
   OpenAI-compatible gateway and has been tested for agents mainly with Claude models.
 - **Maturity:** MAID is a pre-release (0.0.x). Code signing of the installers is not yet active.

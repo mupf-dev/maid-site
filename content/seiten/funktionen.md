@@ -64,7 +64,7 @@ Der Hub kann eine eigene Rufnummer (SIP) bedienen:
 
 ## Sprache
 
-Diktat, Vorlesen und ein Sprachmodus. Die Transkription läuft lokal (whisper.cpp). *In Arbeit:* Meeting-Protokolle
+Diktat, Vorlesen und ein Sprachmodus. Die Transkription läuft lokal (whisper.cpp). Dazu Meeting-Protokolle
 mit Entscheidungen und Aufgaben; das Audio wird nach der Verarbeitung gelöscht.
 
 ## Modelle

@@ -65,7 +65,7 @@ The hub can serve its own phone number (SIP):
 
 ## Voice
 
-Dictation, read-aloud and a voice mode. Transcription runs locally (whisper.cpp). *In progress:* meeting minutes
+Dictation, read-aloud and a voice mode. Transcription runs locally (whisper.cpp). Also included: meeting minutes
 with decisions and action items; the audio is deleted after processing.
 
 ## Models
