@@ -40,7 +40,8 @@ from the computer to the cloud and taken back. Every cloud conversation gets its
 
 - **Projects** with their own instructions, knowledge (searchable), working folder and project memory; projects can be
   created as “local only”.
-- **Memory** and **chat search** across earlier conversations.
+- **Memory** and **chat search** across earlier conversations; in the web app it covers titles, questions and answers
+  of your own and shared cloud conversations.
 - **“Shared” area** for conversations and results from your team.
 
 ## Artifacts

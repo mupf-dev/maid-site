@@ -69,7 +69,8 @@ verfügbar. Plugins können diesen Dialog nicht umgehen.
 
 - **Audit-Log** für Anmeldungen, Freigaben, MCP-Aufrufe, Änderungen an Richtlinien, Budgets, Erweiterungen und
   Projekten – **ohne Inhalte und ohne Schlüssel**. Aufbewahrung einstellbar (Standard 365 Tage).
-- **Manipulationsschutz:** Die Einträge bilden eine Hash-Kette, deren Prüfung Veränderungen anzeigt.
+- **Manipulationsschutz:** Die Einträge bilden eine Hash-Kette, deren Prüfung Veränderungen anzeigt. Sie bleibt
+  auch prüfbar, wenn personenbezogene Daten gelöschter Benutzer entfernt werden.
 - **Nachweis je Gerät** – „Richtlinie angewendet / veraltet“, „Sandbox fehlt“ – und Protokoll gesperrter
   Ziele aus Sandbox, WebFetch, Browser und Cloud.
 - Das LLM-Relay protokolliert nur Metadaten.

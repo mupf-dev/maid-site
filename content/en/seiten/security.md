@@ -70,7 +70,8 @@ available at all. Plugins cannot bypass this dialog.
 
 - **Audit log** for sign-ins, approvals, MCP calls, changes to policies, budgets, extensions and
   projects – **without content and without keys**. Retention is configurable (default 365 days).
-- **Tamper evidence:** entries form a hash chain, and verifying it reveals changes.
+- **Tamper evidence:** entries form a hash chain, and verifying it reveals changes. It stays verifiable even
+  after personal data of deleted users is removed.
 - **Evidence per device** – “policy applied / outdated”, “sandbox missing” – and a log of blocked
   destinations from sandbox, WebFetch, browser and cloud.
 - The LLM relay logs metadata only.

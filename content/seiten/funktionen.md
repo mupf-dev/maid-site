@@ -39,7 +39,8 @@ sich vom Rechner in die Cloud übergeben und zurückholen. Jede Cloud-Unterhaltu
 
 - **Projekte** mit eigenen Anweisungen, Wissen (durchsuchbar), Arbeitsordner und Projekt-Memory; Projekte lassen sich
   als „nur lokal“ anlegen.
-- **Memory** und **Chatsuche** über frühere Unterhaltungen.
+- **Memory** und **Chatsuche** über frühere Unterhaltungen; in der Web-App durchsucht sie Titel, Fragen und Antworten
+  eigener und geteilter Cloud-Unterhaltungen.
 - **Bereich „Geteilt“** für Unterhaltungen und Ergebnisse aus dem Team.
 
 ## Artefakte
