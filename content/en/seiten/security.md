@@ -59,6 +59,9 @@ Policies are merged from **default → organization → team → person**. Field
 **enforced**, and a preview shows the effective policy for each person. Templates: *Strict*, *Standard*,
 *Developer*, *Local only* and *Compliance*.
 
+**Organization instructions:** admins define a text that the assistant receives in every new conversation. Teams
+can add to it, and everyone can read the text that applies to them.
+
 Outdated desktop versions below the minimum version no longer receive data or keys.
 
 ## Tool permissions {#permissions}
@@ -72,6 +75,7 @@ available at all. Plugins cannot bypass this dialog.
   projects – **without content and without keys**. Retention is configurable (default 365 days).
 - **Tamper evidence:** entries form a hash chain, and verifying it reveals changes. It stays verifiable even
   after personal data of deleted users is removed.
+- **Forwarding:** the audit log can be streamed to a SIEM via OpenTelemetry (off by default).
 - **Evidence per device** – “policy applied / outdated”, “sandbox missing” – and a log of blocked
   destinations from sandbox, WebFetch, browser and cloud.
 - The LLM relay logs metadata only.

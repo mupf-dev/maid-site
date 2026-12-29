@@ -58,6 +58,9 @@ Richtlinien werden von **Standard → Organisation → Team → Person** zusamme
 **verbindlich** markieren, eine Vorschau zeigt die wirksame Richtlinie je Person. Vorlagen: *Streng*, *Standard*,
 *Entwickler*, *Nur lokal* und *Compliance*.
 
+**Anweisungen der Organisation:** Admins legen einen Text fest, den der Assistent in jeder neuen Unterhaltung
+mitbekommt. Teams können ihn ergänzen, alle Personen können den für sie geltenden Text lesen.
+
 Veraltete Desktop-Versionen unterhalb der Mindestversion bekommen keine Daten und keine Schlüssel mehr.
 
 ## Berechtigungen für Werkzeuge {#berechtigungen}
@@ -71,6 +74,7 @@ verfügbar. Plugins können diesen Dialog nicht umgehen.
   Projekten – **ohne Inhalte und ohne Schlüssel**. Aufbewahrung einstellbar (Standard 365 Tage).
 - **Manipulationsschutz:** Die Einträge bilden eine Hash-Kette, deren Prüfung Veränderungen anzeigt. Sie bleibt
   auch prüfbar, wenn personenbezogene Daten gelöschter Benutzer entfernt werden.
+- **Weiterleitung:** Das Audit-Log lässt sich laufend per OpenTelemetry an ein SIEM senden (Standard: aus).
 - **Nachweis je Gerät** – „Richtlinie angewendet / veraltet“, „Sandbox fehlt“ – und Protokoll gesperrter
   Ziele aus Sandbox, WebFetch, Browser und Cloud.
 - Das LLM-Relay protokolliert nur Metadaten.

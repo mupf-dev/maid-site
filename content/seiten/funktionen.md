@@ -20,6 +20,11 @@ Telefon und das Teilen von Ergebnissen.
 
 Während ein Agent arbeitet, lassen sich Nachrichten nachschieben; mehrere Unterhaltungen laufen gleichzeitig.
 
+- **Arbeitsordner im laufenden Chat:** Ein begonnener Chat bekommt bei Bedarf einen Arbeitsordner und arbeitet mit
+  Dateien und Befehlen weiter, mit dem bisherigen Verlauf – im Desktop und in der Cloud.
+- **Rückfragen mit Auswahl:** Ist ein Auftrag unklar, fragt das Modell mit einer Karte nach und arbeitet nach der
+  Antwort weiter.
+
 ::: html
 <figure class="shot">
   <picture>
@@ -41,6 +46,7 @@ sich vom Rechner in die Cloud übergeben und zurückholen. Jede Cloud-Unterhaltu
   als „nur lokal“ anlegen.
 - **Memory** und **Chatsuche** über frühere Unterhaltungen; in der Web-App durchsucht sie Titel, Fragen und Antworten
   eigener und geteilter Cloud-Unterhaltungen.
+- **Export:** Unterhaltungen lassen sich als Markdown-Datei speichern.
 - **Bereich „Geteilt“** für Unterhaltungen und Ergebnisse aus dem Team.
 
 ## Artefakte
@@ -80,7 +86,7 @@ Die Modellquelle wird **je Unterhaltung** gewählt. Mehr dazu unter [Sicherheit 
 
 ## Erweiterungen
 
-MCP-Server (lokal und entfernt), signierte MCP-Bundles (.mcpb), Skills und Plugins mit Slash-Befehlen. Mitgeliefert
+MCP-Server (lokal und entfernt, auch mit OAuth-Anmeldung im Browser), signierte MCP-Bundles (.mcpb), Skills und Plugins mit Slash-Befehlen. Mitgeliefert
 werden Office-Skills (Word, Excel, PowerPoint, PDF) und eine eingebaute Hilfe, die Fragen zum Produkt im Chat
 beantwortet. Details: [Für Entwickler](entwickler.html).
 

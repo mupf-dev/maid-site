@@ -31,6 +31,11 @@ While an agent is working, you can send follow-up messages; several conversation
 </figure>
 :::
 
+- **Working folder in a running chat:** a chat that has already started can be given a working folder and continue
+  with files and commands, keeping its history – on the desktop and in the cloud.
+- **Follow-up questions with options:** if a task is unclear, the model asks with a card and continues after the
+  answer.
+
 ## Cloud sessions
 
 Agent conversations can continue on the hub even when the laptop lid is closed. A conversation can be handed over
@@ -42,6 +47,7 @@ from the computer to the cloud and taken back. Every cloud conversation gets its
   created as “local only”.
 - **Memory** and **chat search** across earlier conversations; in the web app it covers titles, questions and answers
   of your own and shared cloud conversations.
+- **Export:** conversations can be saved as a Markdown file.
 - **“Shared” area** for conversations and results from your team.
 
 ## Artifacts
@@ -81,7 +87,7 @@ The model source is chosen **per conversation**. More under [Security & governan
 
 ## Extensions
 
-MCP servers (local and remote), signed MCP bundles (.mcpb), skills and plugins with slash commands. Included
+MCP servers (local and remote, including OAuth sign-in in the browser), signed MCP bundles (.mcpb), skills and plugins with slash commands. Included
 are Office skills (Word, Excel, PowerPoint, PDF) and a built-in help that answers questions about the product in the chat.
 Details: [For developers](developers.html).
 
