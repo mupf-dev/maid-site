@@ -21,7 +21,8 @@ Telefon und das Teilen von Ergebnissen.
 Während ein Agent arbeitet, lassen sich Nachrichten nachschieben; mehrere Unterhaltungen laufen gleichzeitig.
 
 - **Arbeitsordner im laufenden Chat:** Ein begonnener Chat bekommt bei Bedarf einen Arbeitsordner und arbeitet mit
-  Dateien und Befehlen weiter, mit dem bisherigen Verlauf – im Desktop und in der Cloud.
+  Dateien und Befehlen weiter, mit dem bisherigen Verlauf – im Desktop und in der Cloud. Braucht eine Aufgabe Dateien, schlägt
+  der Assistent das selbst vor; ohne Bestätigung ändert sich nichts.
 - **Rückfragen mit Auswahl:** Ist ein Auftrag unklar, fragt das Modell mit einer Karte nach und arbeitet nach der
   Antwort weiter.
 

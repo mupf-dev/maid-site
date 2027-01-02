@@ -32,7 +32,8 @@ While an agent is working, you can send follow-up messages; several conversation
 :::
 
 - **Working folder in a running chat:** a chat that has already started can be given a working folder and continue
-  with files and commands, keeping its history – on the desktop and in the cloud.
+  with files and commands, keeping its history – on the desktop and in the cloud. If a task needs files, the
+  assistant suggests this itself; nothing changes without confirmation.
 - **Follow-up questions with options:** if a task is unclear, the model asks with a card and continues after the
   answer.
 
